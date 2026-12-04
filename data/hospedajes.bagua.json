@@ -22,5 +22,13 @@
     "descripcion": "Un tercer punto para comprobar el recorrido.",
     "latitud": -5.6420,
     "longitud": -78.5350
+  },
+  {
+    "id": "H04",
+    "nombre": "Hospedaje de ejemplo Este",
+    "direccion": "Punto didáctico este, Bagua",
+    "descripcion": "Cuarto registro ficticio agregado al JSON.",
+    "latitud": -5.6380,
+    "longitud": -78.5280
   }
 ]
